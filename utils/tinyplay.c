@@ -363,7 +363,7 @@ int main(int argc, char **argv)
 
     cmd.config.silence_threshold = cmd.config.period_size * cmd.config.period_count;
     cmd.config.stop_threshold = cmd.config.period_size * cmd.config.period_count;
-    cmd.config.start_threshold = cmd.config.period_size;
+    cmd.config.start_threshold = cmd.config.period_size * cmd.config.period_count;
 
     if (ctx_init(&ctx, &cmd) < 0) {
         return EXIT_FAILURE;
